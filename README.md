@@ -3,9 +3,13 @@
 <!-- SAMRUDHI CHATTAR | GITHUB PROFILE README             -->
 <!-- ================================================== -->
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/samrudhichattar-blip/samrudhichattar-blip/main/Animated%20Infinity%20Wave%20Banner%20Grid.gif" width="100%" alt="Samrudhi Chattar - Animated Engineering Banner"/>
-</p>
+<div align="center">
+
+<img src="./profile-banner.gif"
+     width="100%"
+     alt="Samrudhi Chattar — Animated Engineering Banner"/>
+
+</div>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&duration=3000&pause=1000&color=C69A73&center=true&vCenter=true&width=750&lines=Building+ideas+into+reality.;Engineering+with+curiosity.;Creating+with+intention.;Always+learning.+Always+building." alt="Animated introduction"/>
