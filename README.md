@@ -1,157 +1,302 @@
-![Profile Banner](./profile-banner.gif)
+<!-- =========================================================
+     SAMRUDHI CHATTER | GITHUB PROFILE
+     Dark Editorial · Emerald · Cream · Muted Gold
+========================================================= -->
 
-# Hey, I'm Samrudhi.
+<p align="center">
+  <img src="./profile-banner.gif" width="100%" alt="Samrudhi Chattar — GitHub Profile Banner" />
+</p>
 
-**Computer Science Student · Developer · Research Enthusiast · Aspiring Entrepreneur**
+<h1 align="center">SAMRUDHI CHATTER</h1>
 
-I like understanding how things work, figuring out what could work better, and building solutions around those ideas.
+<h3 align="center">Building ideas into products. Exploring technology beyond code.</h3>
 
-Most of my time goes into experimenting with software, developing projects, exploring AI/ML, and learning how technology can become something people actually use.
+<p align="center">
+  <b>Computer Engineering Student @ VIT Pune</b>
+  <br/>
+  Full-Stack Development · AI/ML · Research · Entrepreneurship
+</p>
 
-I'm still learning, still experimenting, and always working on the next idea.
+<p align="center">
+  <a href="https://github.com/samrudhichattar-blip">
+    <img src="https://img.shields.io/badge/GitHub-18181B?style=flat-square&logo=github&logoColor=white" />
+  </a>
+  <img src="https://img.shields.io/badge/Building-Real%20World%20Projects-174D3A?style=flat-square" />
+  <img src="https://img.shields.io/badge/Always-Learning-C5A46D?style=flat-square" />
+</p>
 
 ---
 
-## A little about what I do
+## 01 — THE PERSON BEHIND THE CODE
 
-- Build full-stack applications and explore product development.
-- Experiment with AI, machine learning, and data-driven systems.
-- Work on database design, algorithms, and software engineering.
-- Explore research and technical problem-solving.
-- Learn about entrepreneurship and turning ideas into products.
+Hey! I'm Samrudhi, a Computer Engineering student at VIT Pune who enjoys exploring the intersection of technology, problem-solving, research and entrepreneurship.
 
-I prefer learning by building — understanding a concept, applying it, breaking things, and improving the result.
+I like taking an idea, understanding the problem behind it, and figuring out how to build something useful around it.
+
+My interests have gradually expanded from programming and databases into full-stack engineering, AI/ML, research and product development.
+
+I believe the best way to understand technology is to build with it — experiment, make mistakes, improve and keep going.
+
+**A few things that define my journey:**
+
+- Building full-stack applications with real-world use cases.
+- Exploring AI/ML and data-driven problem solving.
+- Working on database systems and software engineering projects.
+- Participating in hackathons and collaborative technical initiatives.
+- Exploring academic research and innovation.
+- Taking on technical coordination and team responsibilities.
 
 ---
 
-## Things I've been building
+## 02 — WHAT I'VE BEEN BUILDING
 
-### NutriTrack — Nutrition meets technology
+I prefer projects that involve more than just writing code — projects where there's a problem to understand, a system to design and something meaningful to deliver.
 
-A full-stack nutrition and grocery planning platform designed to help people make more informed food choices.
+### 01. NutriTrack
 
-- Personalized nutrition planning and goal estimation.
-- Food discovery and nutrition information.
-- Grocery basket management and nutrition insights.
-- User authentication and profile management.
-- Web and Android application experience.
+**Smart Nutrition & Grocery Planning Platform**
 
-`React` `TypeScript` `Node.js` `Express` `PostgreSQL` `React Native`
+<p>
+  <img src="https://img.shields.io/badge/Full--Stack-174D3A?style=flat-square" />
+  <img src="https://img.shields.io/badge/Web%20%2B%20Mobile-C5A46D?style=flat-square&labelColor=252525" />
+</p>
 
-[Explore NutriTrack](https://github.com/samrudhichattar-blip/NutriTrack)
+NutriTrack is a nutrition and grocery companion designed to connect personalized nutrition goals with food discovery and grocery planning.
 
-### AutoNormalizer — Making data more organized
+**What I've worked on:**
+- User registration, authentication and profile management.
+- Personalized nutrition goal estimation.
+- Food discovery, search and filtering.
+- Meal planning and grocery basket management.
+- Quantity-aware basket calculations.
+- Basket health scores and nutrition insights.
+- Responsive web experience and Android application.
 
-A database management project that transforms unorganized CSV datasets into structured relational database designs.
+**Technology**
 
+`React` `TypeScript` `Vite` `Node.js` `Express` `PostgreSQL` `React Native` `Expo`
+
+**Deployment & Infrastructure**
+
+`Vercel` · `Render` · `Neon`
+
+**Repository:** [Explore NutriTrack](https://github.com/samrudhichattar-blip/NutriTrack)
+
+---
+
+### 02. AutoNormalizer
+
+**Automated Database Normalization & Analysis**
+
+<p>
+  <img src="https://img.shields.io/badge/DBMS-174D3A?style=flat-square" />
+  <img src="https://img.shields.io/badge/Data%20Engineering-C5A46D?style=flat-square&labelColor=252525" />
+</p>
+
+AutoNormalizer explores how unorganized CSV data can be transformed into structured relational database designs.
+
+**What I've worked on:**
 - CSV upload and data profiling.
 - Functional dependency analysis.
 - Candidate key identification.
-- Automated normalization from 1NF to BCNF and 4NF.
-- Dataset-aware assistant.
+- Normalization from 1NF, 2NF and 3NF to BCNF and 4NF.
+- Dataset-aware assistant and analysis support.
+- Relational database design and optimization.
 
-`Python` `DBMS` `Database Design` `Data Analysis`
+**Technology**
 
-[Explore AutoNormalizer](https://github.com/samrudhichattar-blip/AutoNormalizer)
+`Python` · `DBMS` · `Database Design` · `Data Analysis`
 
-### RingWatch — Exploring fraud detection
+**Repository:** [Explore AutoNormalizer](https://github.com/samrudhichattar-blip/AutoNormalizer)
+
+---
+
+### 03. RingWatch
+
+**Exploring Fraud Ring Detection with Machine Learning**
+
+<p>
+  <img src="https://img.shields.io/badge/AI%20%2F%20ML-174D3A?style=flat-square" />
+  <img src="https://img.shields.io/badge/Exploration-C5A46D?style=flat-square&labelColor=252525" />
+</p>
 
 An ongoing project exploring how transaction relationships and network patterns can help identify coordinated fraudulent activity.
 
+**Areas of exploration:**
 - Transaction data analysis.
 - Suspicious pattern identification.
 - Relationship and network analysis.
-- Machine learning exploration.
+- Machine learning approaches to fraud detection.
 
-`Python` `Machine Learning` `Graph Analytics`
+**Technology**
 
-### PayPlan — Mathematics for everyday finance
+`Python` · `Machine Learning` · `Graph Analytics` · `Data Analysis`
 
-A Discrete Mathematics project exploring how mathematical concepts can be applied to practical financial planning.
+---
 
-- Loan and EMI calculations.
-- Savings planning.
+### 04. PayPlan
+
+**Mathematics Behind Financial Planning**
+
+A Discrete Mathematics project exploring the application of mathematical concepts to practical financial planning.
+
+**Areas of focus:**
+- Loan and EMI planning.
+- Savings projections.
 - Recurrence relations.
 - Generating functions.
-- Financial modelling.
+- Mathematical modelling of financial scenarios.
 
-`Discrete Mathematics` `Algorithms` `Financial Modelling`
+**Concepts**
 
----
-
-## Research & innovation
-
-### SafeCross
-
-A research project focused on technology-driven problem-solving, technical analysis, and practical applications.
-
-- Research paper prepared for the ICSCDS conference.
-- Technical problem analysis and solution development.
-- Research methodology and academic documentation.
-
-I'm interested in exploring how research can move beyond theory and contribute to useful engineering solutions.
+`Discrete Mathematics` · `Recurrence Relations` · `Generating Functions`
 
 ---
 
-## My toolkit
+## 03 — RESEARCH & INNOVATION
 
-**Languages**
+### SafeCross — Research Paper
 
-Python · C++ · JavaScript · TypeScript
+<kbd>ACCEPTED · ICSCDS</kbd>
 
-**Frontend**
+An academic research project focused on developing and presenting a technology-driven solution.
 
-React · Vite · HTML · CSS
+The work involved exploring the problem, developing the proposed approach, preparing technical documentation and communicating the research through an academic conference.
 
-**Backend**
+**Research experience includes:**
+- Problem identification and analysis.
+- Literature exploration.
+- Research methodology.
+- Technical documentation.
+- Academic paper preparation and presentation.
 
-Node.js · Express.js · REST APIs
+*Research paper accepted at ICSCDS.*
 
-**Databases**
+---
 
-PostgreSQL · Neon · MongoDB
+## 04 — LEADERSHIP & COLLABORATION
 
-**Cloud & Deployment**
+I enjoy being involved in technical communities, collaborating with people and contributing beyond individual project work.
 
-Vercel · Render · Neon
+<table>
+  <tr>
+    <td width="50%">
+      <h3>Technical Coordinator</h3>
+      <b>Abhivriddhi · VIT Pune</b>
+      <p>Contributing to technical coordination, team collaboration and technology-related initiatives.</p>
+    </td>
+    <td width="50%">
+      <h3>Technical Coordinator</h3>
+      <b>CSA · VIT Pune</b>
+      <p>Working with the technical team and contributing to coordination and technical activities.</p>
+    </td>
+  </tr>
+</table>
 
-**Developer Tools**
+### Hackathon Participation
 
-Git · GitHub · GitHub Desktop · VS Code · Postman
+I have participated in hackathons, exploring problem statements, collaborating with teams and working on solution development under time constraints.
 
-**Mobile Development**
+For me, hackathons are a great opportunity to learn quickly, exchange ideas and experience practical problem-solving.
 
-React Native · Expo
+---
 
-## What I'm exploring right now
+## 05 — THE TECHNOLOGY TOOLKIT
+
+Technologies and tools I've worked with or explored across my projects.
+
+### Programming Languages
+
+<p>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+</p>
+
+### Frontend Development
+
+<p>
+  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
+  <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" />
+</p>
+
+### Backend & Databases
+
+<p>
+  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" />
+  <img src="https://img.shields.io/badge/Express-404D59?style=flat-square&logo=express&logoColor=white" />
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
+  <img src="https://img.shields.io/badge/Neon-00E599?style=flat-square&logo=neon&logoColor=black" />
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" />
+</p>
+
+### Cloud & Deployment
+
+<p>
+  <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" />
+  <img src="https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=black" />
+  <img src="https://img.shields.io/badge/Neon-00E599?style=flat-square&logo=neon&logoColor=black" />
+</p>
+
+### Mobile Development
+
+<p>
+  <img src="https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
+  <img src="https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white" />
+</p>
+
+### Development Tools
+
+<p>
+  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub_Desktop-8034A9?style=flat-square&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white" />
+</p>
+
+---
+
+## 06 — CURRENTLY EXPLORING
 
 | Area | What interests me |
-|---|---|
-| Software Engineering | Building reliable applications |
-| AI / ML | Practical intelligent systems |
-| Data & Databases | Data modelling and analysis |
-| Research | Exploring technical approaches |
-| Product Development | Turning ideas into usable products |
-| Entrepreneurship | Understanding products, people and business |
+|:---|:---|
+| AI & Machine Learning | Practical intelligent systems and ML applications |
+| Full-Stack Engineering | Building reliable, scalable applications |
+| Data & Databases | Data modelling, normalization and optimization |
+| Research | Technical innovation and experimentation |
+| Product Development | Understanding users and building useful products |
+| Entrepreneurship | Turning ideas into sustainable products |
 
 ---
 
-## Beyond the code
+## 07 — BEYOND THE CODE
 
-I enjoy the process of taking an idea and figuring out what it could become.
+Technology is one part of what interests me. I also enjoy bringing people, ideas and different perspectives together.
 
-I'm particularly interested in the space where technology, research, creativity, and entrepreneurship meet.
+I'm curious about how products are built, how teams work, how research becomes innovation and how an idea can eventually become a business.
 
-For me, building something is not just about getting the code to work. It's about understanding the problem, making thoughtful decisions, and continuously improving the result.
-
----
-
-## Let's connect
-
-I'm always happy to connect with people who enjoy building, experimenting, sharing ideas, and learning together.
-
-[GitHub](https://github.com/samrudhichattar-blip)
+My long-term ambition is to build technology-driven products of my own — combining engineering, creativity and an entrepreneurial mindset.
 
 ---
 
-*Think deeply. Build deliberately. Keep exploring.*
+## 08 — LET'S CONNECT
+
+I'm always open to connecting with developers, researchers, students, builders and people who enjoy exploring new ideas.
+
+<p align="center">
+  <a href="https://github.com/samrudhichattar-blip">
+    <img src="https://img.shields.io/badge/GitHub-Explore%20my%20work-18181B?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>
+
+<p align="center">
+  <i>Curious by nature. Building with purpose. Growing through every experiment.</i>
+</p>
+
+<p align="center">
+  <sub>Designed with intention · Built through curiosity</sub>
+</p>
