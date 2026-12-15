@@ -1,287 +1,157 @@
+![Profile Banner](./profile-banner.gif)
 
-<!-- ================================================== -->
-<!-- SAMRUDHI CHATTAR | GITHUB PROFILE README             -->
-<!-- ================================================== -->
+# Hey, I'm Samrudhi.
 
-<div align="center">
+**Computer Science Student · Developer · Research Enthusiast · Aspiring Entrepreneur**
 
-<img src="./profile-banner.gif"
-     width="100%"
-     alt="Samrudhi Chattar — Animated Engineering Banner"/>
+I like understanding how things work, figuring out what could work better, and building solutions around those ideas.
 
-</div>
+Most of my time goes into experimenting with software, developing projects, exploring AI/ML, and learning how technology can become something people actually use.
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&duration=3000&pause=1000&color=C69A73&center=true&vCenter=true&width=750&lines=Building+ideas+into+reality.;Engineering+with+curiosity.;Creating+with+intention.;Always+learning.+Always+building." alt="Animated introduction"/>
-</p>
-
-<p align="center">
-  <code>FULL-STACK</code> ✦
-  <code>AI / ML</code> ✦
-  <code>RESEARCH</code> ✦
-  <code>ENTREPRENEURSHIP</code>
-</p>
-
-<p align="center">
-  <a href="https://github.com/samrudhichattar-blip">GITHUB</a>
-  &nbsp; ✦ &nbsp;
-  <a href="https://github.com/samrudhichattar-blip?tab=repositories">EXPLORE PROJECTS</a>
-</p>
+I'm still learning, still experimenting, and always working on the next idea.
 
 ---
 
-# 00 — A DIGITAL ATELIER
+## A little about what I do
 
-*Where logical thinking meets creative experimentation.*
+- Build full-stack applications and explore product development.
+- Experiment with AI, machine learning, and data-driven systems.
+- Work on database design, algorithms, and software engineering.
+- Explore research and technical problem-solving.
+- Learn about entrepreneurship and turning ideas into products.
 
-### THE PERSON BEHIND THE CODE
-
-Hey! I'm **Samrudhi Chattar**, a Computer Science student, developer, researcher and aspiring entrepreneur.
-
-I enjoy turning ideas into working products — from understanding a problem and designing a solution to developing, testing and refining the final experience.
-
-My interests lie at the intersection of software engineering, artificial intelligence, research and product innovation.
-
-I believe technology becomes interesting when engineering meets imagination.
-
-```python
-class Samrudhi:
-
-    identity = "Engineer of Ideas"
-
-    interests = [
-        "Full-Stack Development",
-        "Artificial Intelligence",
-        "Machine Learning",
-        "Research & Innovation",
-        "Product Development",
-        "Entrepreneurship"
-    ]
-
-    philosophy = "Think deeply. Build deliberately."
-    current_mode = "Learning by building"
-```
+I prefer learning by building — understanding a concept, applying it, breaking things, and improving the result.
 
 ---
 
-# 01 — SELECTED WORKS
+## Things I've been building
 
-*A collection of ideas, experiments and systems.*
+### NutriTrack — Nutrition meets technology
 
-<table>
-<tr>
-<td width="50%" valign="top">
+A full-stack nutrition and grocery planning platform designed to help people make more informed food choices.
 
-### 01 / NUTRITRACK
+- Personalized nutrition planning and goal estimation.
+- Food discovery and nutrition information.
+- Grocery basket management and nutrition insights.
+- User authentication and profile management.
+- Web and Android application experience.
 
-**Nutrition meets technology.**
+`React` `TypeScript` `Node.js` `Express` `PostgreSQL` `React Native`
 
-A full-stack nutrition and wellness platform designed to help users make informed food choices.
+[Explore NutriTrack](https://github.com/samrudhichattar-blip/NutriTrack)
 
-- Personalized nutrition goals
-- Food and nutrition database
-- Smart basket management
-- User profiles and authentication
-- Nutrition tracking and health scoring
-- Progressive Web App experience
+### AutoNormalizer — Making data more organized
 
-**TECH STACK**
+A database management project that transforms unorganized CSV datasets into structured relational database designs.
 
-`React` `TypeScript` `Node.js` `Express` `PostgreSQL`
-
-<a href="https://github.com/samrudhichattar-blip/NutriTrack">EXPLORE NUTRITRACK ↗</a>
-
-</td>
-<td width="50%" valign="top">
-
-### 02 / AUTONORMALIZER
-
-**Making unstructured data organized.**
-
-A DBMS project that transforms unorganized CSV datasets into normalized relational database structures.
-
-- CSV upload and data profiling
-- Functional dependency analysis
-- Candidate key identification
-- Automated normalization
-- 1NF, 2NF, 3NF, BCNF and 4NF
-- Dataset-aware assistant
-
-**TECH STACK**
+- CSV upload and data profiling.
+- Functional dependency analysis.
+- Candidate key identification.
+- Automated normalization from 1NF to BCNF and 4NF.
+- Dataset-aware assistant.
 
 `Python` `DBMS` `Database Design` `Data Analysis`
 
-<a href="https://github.com/samrudhichattar-blip/AutoNormalizer">EXPLORE AUTONORMALIZER ↗</a>
+[Explore AutoNormalizer](https://github.com/samrudhichattar-blip/AutoNormalizer)
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+### RingWatch — Exploring fraud detection
 
-### 03 / RINGWATCH
+An ongoing project exploring how transaction relationships and network patterns can help identify coordinated fraudulent activity.
 
-**Finding patterns behind suspicious transactions.**
+- Transaction data analysis.
+- Suspicious pattern identification.
+- Relationship and network analysis.
+- Machine learning exploration.
 
-An ongoing fraud detection project exploring how transaction relationships and network patterns can help identify coordinated fraudulent activity.
+`Python` `Machine Learning` `Graph Analytics`
 
-- Transaction data analysis
-- Suspicious pattern identification
-- Relationship and network analysis
-- Machine learning exploration
-- Fraud ring detection
+### PayPlan — Mathematics for everyday finance
 
-**TECH STACK**
+A Discrete Mathematics project exploring how mathematical concepts can be applied to practical financial planning.
 
-`Python` `Machine Learning` `Data Analysis` `Graph Analytics`
-
-</td>
-<td width="50%" valign="top">
-
-### 04 / PAYPLAN
-
-**Mathematics meets financial planning.**
-
-A Discrete Mathematics project applying mathematical concepts to practical financial planning.
-
-- Loan and EMI calculations
-- Savings planning
-- Recurrence relations
-- Generating functions
-- Financial modelling
-
-**FOCUS**
+- Loan and EMI calculations.
+- Savings planning.
+- Recurrence relations.
+- Generating functions.
+- Financial modelling.
 
 `Discrete Mathematics` `Algorithms` `Financial Modelling`
 
-<a href="https://github.com/samrudhichattar-blip/PayPlan-2.0">EXPLORE PAYPLAN ↗</a>
-
-</td>
-</tr>
-</table>
-
 ---
 
-# 02 — RESEARCH & INNOVATION
+## Research & innovation
 
-### SAFECROSS
+### SafeCross
 
-**Research driven by practical problem-solving.**
-
-A research project focused on developing a technology-driven solution.
+A research project focused on technology-driven problem-solving, technical analysis, and practical applications.
 
 - Research paper prepared for the ICSCDS conference.
 - Technical problem analysis and solution development.
 - Research methodology and academic documentation.
-- Focus on practical innovation.
 
-*Exploring the space between engineering research and real-world applications.*
-
----
-
-# 03 — THE TOOLKIT
-
-*Technologies I use to turn concepts into working systems.*
-
-### PROGRAMMING LANGUAGES
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=python,cpp,java,js,ts" alt="Programming languages"/>
-</p>
-
-### FRONTEND & BACKEND
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,react,vite,nodejs,express" alt="Frontend and backend technologies"/>
-</p>
-
-### DATABASES & DEVELOPMENT TOOLS
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=postgres,mongodb,git,github,vscode,vercel" alt="Databases and tools"/>
-</p>
+I'm interested in exploring how research can move beyond theory and contribute to useful engineering solutions.
 
 ---
 
-# 04 — GITHUB OBSERVATORY
+## My toolkit
 
-*Every commit is a small step towards building something better.*
+**Languages**
 
-<p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=samrudhichattar-blip&show_icons=true&hide_border=true&bg_color=080B12&title_color=C69A73&icon_color=85B7C9&text_color=E8E2D7" alt="GitHub statistics"/>
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=samrudhichattar-blip&layout=compact&hide_border=true&bg_color=080B12&title_color=C69A73&text_color=E8E2D7" alt="Most used languages"/>
-</p>
+Python · C++ · JavaScript · TypeScript
 
-<p align="center">
-  <img width="75%" src="https://streak-stats.demolab.com?user=samrudhichattar-blip&theme=dark&hide_border=true&background=080B12&ring=C69A73&fire=85B7C9&currStreakLabel=C69A73" alt="GitHub contribution streak"/>
-</p>
+**Frontend**
 
----
+React · Vite · HTML · CSS
 
-# 05 — CONTRIBUTION CANVAS
+**Backend**
 
-*An evolving record of curiosity, consistency and experimentation.*
+Node.js · Express.js · REST APIs
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=samrudhichattar-blip&bg_color=080B12&color=E8E2D7&line=C69A73&point=85B7C9&area=true&hide_border=true" width="100%" alt="GitHub activity graph"/>
-</p>
+**Databases**
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/samrudhichattar-blip/samrudhichattar-blip/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub contribution snake animation"/>
-</p>
+PostgreSQL · Neon · MongoDB
 
----
+**Cloud & Deployment**
 
-# 06 — BEYOND THE CODE
+Vercel · Render · Neon
 
-I am interested in more than just writing software.
+**Developer Tools**
 
-I enjoy exploring how technology can become a product, how research can lead to innovation and how ideas can evolve into something people can actually use.
+Git · GitHub · GitHub Desktop · VS Code · Postman
 
-**WHAT DRIVES ME**
+**Mobile Development**
 
-- Building products rather than just prototypes.
-- Exploring the possibilities of AI and emerging technologies.
-- Understanding problems before writing solutions.
-- Experimenting with ideas and learning through implementation.
-- Developing an entrepreneurial approach to technology.
+React Native · Expo
+
+## What I'm exploring right now
+
+| Area | What interests me |
+|---|---|
+| Software Engineering | Building reliable applications |
+| AI / ML | Practical intelligent systems |
+| Data & Databases | Data modelling and analysis |
+| Research | Exploring technical approaches |
+| Product Development | Turning ideas into usable products |
+| Entrepreneurship | Understanding products, people and business |
 
 ---
 
-# 07 — CURRENTLY EXPLORING
+## Beyond the code
 
-| AREA | DIRECTION |
-|:---|:---|
-| Software Engineering | Building scalable applications |
-| AI / ML | Intelligent systems and practical applications |
-| Research | Exploring new technical approaches |
-| Product Development | Turning concepts into useful products |
-| Entrepreneurship | Understanding innovation and business |
+I enjoy the process of taking an idea and figuring out what it could become.
+
+I'm particularly interested in the space where technology, research, creativity, and entrepreneurship meet.
+
+For me, building something is not just about getting the code to work. It's about understanding the problem, making thoughtful decisions, and continuously improving the result.
 
 ---
 
-# 08 — LET'S CONNECT
+## Let's connect
 
-*Good ideas become better when people collaborate.*
+I'm always happy to connect with people who enjoy building, experimenting, sharing ideas, and learning together.
 
-<p align="center">
-  <a href="https://github.com/samrudhichattar-blip">
-    <img src="https://img.shields.io/badge/GitHub-080B12?style=for-the-badge&logo=github&logoColor=E8E2D7" alt="GitHub"/>
-  </a>
-  <a href="https://github.com/samrudhichattar-blip?tab=repositories">
-    <img src="https://img.shields.io/badge/Explore_Projects-C69A73?style=for-the-badge&logo=github&logoColor=080B12" alt="Projects"/>
-  </a>
-</p>
+[GitHub](https://github.com/samrudhichattar-blip)
 
 ---
-
-<p align="center">
-
-### THE NEXT IDEA IS ALWAYS IN PROGRESS.
 
 *Think deeply. Build deliberately. Keep exploring.*
-
-**SAMRUDHI CHATTAR**
-
-<sub>Engineering with curiosity. Creating with intention.</sub>
-
-</p>
