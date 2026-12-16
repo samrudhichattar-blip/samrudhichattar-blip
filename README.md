@@ -10,8 +10,6 @@
 
 <img src="./assets/projects.svg" width="100%" alt="Selected Works"/>
 
-<img src="./assets/projects.svg" width="100%" alt="Selected Works"/>
-
 <p>
   <a href="https://github.com/samrudhichattar-blip/NutriTrack"><img src="https://img.shields.io/badge/01_%2F_NUTRITRACK_%E2%86%97-0A0B0E?style=for-the-badge&labelColor=0A0B0E&color=0A0B0E" alt="NutriTrack"/></a>
   <a href="https://github.com/samrudhichattar-blip/AutoNormalizer"><img src="https://img.shields.io/badge/02_%2F_AUTONORMALIZER_%E2%86%97-0A0B0E?style=for-the-badge&labelColor=0A0B0E&color=0A0B0E" alt="AutoNormalizer"/></a>
