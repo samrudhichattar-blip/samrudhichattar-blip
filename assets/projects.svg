@@ -1,0 +1,50 @@
+<svg fill="none" viewBox="0 0 900 310" width="900" height="310" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    .bg { fill: #0A0B0E; }
+    .card { fill: #0E1015; stroke: #23252E; stroke-width: 1.2; }
+    .header { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 11px; fill: #C69A73; letter-spacing: 1.8px; }
+    .title { font-family: Georgia, 'Times New Roman', serif; font-size: 20px; fill: #E8E2D7; }
+    .desc { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; font-size: 12.5px; fill: #9497A3; }
+    .tag-box { fill: #15171E; stroke: #282B36; stroke-width: 1; }
+    .tag { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 10px; fill: #C69A73; }
+  </style>
+
+  <rect x="1" y="1" width="898" height="308" rx="12" class="bg" stroke="#23252E" stroke-width="1.2" />
+
+  <rect x="28" y="22" width="8" height="8" rx="2" fill="#C69A73" />
+  <text x="46" y="30" class="header">SELECTED WORKS</text>
+
+  
+  <rect x="28" y="48" width="412" height="112" rx="10" class="card" />
+  <circle cx="48" cy="70" r="3.5" fill="#C69A73" />
+  <text x="60" y="75" class="title">NutriTrack</text>
+  <text x="48" y="98" class="desc">Full-stack nutrition &amp; smart basket PWA for informed food choices.</text>
+  <rect x="48" y="118" width="54" height="22" rx="5" class="tag-box" /><text x="75" y="133" text-anchor="middle" class="tag">React</text>
+  <rect x="110" y="118" width="82" height="22" rx="5" class="tag-box" /><text x="151" y="133" text-anchor="middle" class="tag">TypeScript</text>
+  <rect x="200" y="118" width="86" height="22" rx="5" class="tag-box" /><text x="243" y="133" text-anchor="middle" class="tag">PostgreSQL</text>
+
+  
+  <rect x="460" y="48" width="412" height="112" rx="10" class="card" />
+  <circle cx="480" cy="70" r="3.5" fill="#C69A73" />
+  <text x="492" y="75" class="title">AutoNormalizer</text>
+  <text x="480" y="98" class="desc">Transforms raw CSV datasets into 1NF–4NF normalized relational schemas.</text>
+  <rect x="480" y="118" width="52" height="22" rx="5" class="tag-box" /><text x="506" y="133" text-anchor="middle" class="tag">DBMS</text>
+  <rect x="540" y="118" width="96" height="22" rx="5" class="tag-box" /><text x="588" y="133" text-anchor="middle" class="tag">Normalization</text>
+  <rect x="644" y="118" width="64" height="22" rx="5" class="tag-box" /><text x="676" y="133" text-anchor="middle" class="tag">Python</text>
+
+  
+  <rect x="28" y="176" width="412" height="112" rx="10" class="card" />
+  <circle cx="48" cy="198" r="3.5" fill="#C69A73" />
+  <text x="60" y="203" class="title">PayPlan 2.0</text>
+  <text x="48" y="226" class="desc">Discrete math financial engine using recurrence relations &amp; EMI models.</text>
+  <rect x="48" y="246" width="106" height="22" rx="5" class="tag-box" /><text x="101" y="261" text-anchor="middle" class="tag">Discrete Math</text>
+  <rect x="162" y="246" width="84" height="22" rx="5" class="tag-box" /><text x="204" y="261" text-anchor="middle" class="tag">Algorithms</text>
+
+  
+  <rect x="460" y="176" width="412" height="112" rx="10" class="card" />
+  <circle cx="480" cy="198" r="3.5" fill="#C69A73" />
+  <text x="492" y="203" class="title">RingWatch &amp; Nexus</text>
+  <text x="480" y="226" class="desc">Experimental systems &amp; software prototypes built from zero to one.</text>
+  <rect x="480" y="246" width="86" height="22" rx="5" class="tag-box" /><text x="523" y="261" text-anchor="middle" class="tag">Full-Stack</text>
+  <rect x="574" y="246" width="68" height="22" rx="5" class="tag-box" /><text x="608" y="261" text-anchor="middle" class="tag">AI / ML</text>
+</svg>
