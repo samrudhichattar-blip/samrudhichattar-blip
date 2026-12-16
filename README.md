@@ -1,302 +1,274 @@
-<!-- =========================================================
-     SAMRUDHI CHATTER | GITHUB PROFILE
-     Dark Editorial · Emerald · Cream · Muted Gold
-========================================================= -->
 
-<p align="center">
-  <img src="./profile-banner.gif" width="100%" alt="Samrudhi Chattar — GitHub Profile Banner" />
-</p>
+<div align="center">
 
-<h1 align="center">SAMRUDHI CHATTER</h1>
+<img src="./profile-banner.gif" width="100%" alt="Samrudhi Chattar — Developer Portfolio"/>
 
-<h3 align="center">Building ideas into products. Exploring technology beyond code.</h3>
+<br/>
 
-<p align="center">
-  <b>Computer Engineering Student @ VIT Pune</b>
-  <br/>
-  Full-Stack Development · AI/ML · Research · Entrepreneurship
-</p>
+# SAMRUDHI CHATTER
 
-<p align="center">
-  <a href="https://github.com/samrudhichattar-blip">
-    <img src="https://img.shields.io/badge/GitHub-18181B?style=flat-square&logo=github&logoColor=white" />
-  </a>
-  <img src="https://img.shields.io/badge/Building-Real%20World%20Projects-174D3A?style=flat-square" />
-  <img src="https://img.shields.io/badge/Always-Learning-C5A46D?style=flat-square" />
-</p>
+### `ENGINEERING · CREATIVITY · INNOVATION`
+
+Computer Engineering Student @ VIT Pune
+
+Building meaningful products at the intersection of  
+**Full-Stack Development · AI/ML · Research · Entrepreneurship**
+
+<br/>
+
+[![GitHub](https://img.shields.io/badge/GitHub-181818?style=for-the-badge&logo=github&logoColor=F5EBDD)](https://github.com/samrudhichattar-blip)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/)
+[![Email](https://img.shields.io/badge/Contact-D6C5A1?style=for-the-badge&logo=gmail&logoColor=202820)](mailto:samrudhichattar@gmail.com)
+
+</div>
 
 ---
 
-## 01 — THE PERSON BEHIND THE CODE
+<div align="center">
 
-Hey! I'm Samrudhi, a Computer Engineering student at VIT Pune who enjoys exploring the intersection of technology, problem-solving, research and entrepreneurship.
+<img src="https://capsule-render.vercel.app/api?type=rect&color=183C32&height=3&section=header" width="100%"/>
 
-I like taking an idea, understanding the problem behind it, and figuring out how to build something useful around it.
+### 01 / THE STORY
 
-My interests have gradually expanded from programming and databases into full-stack engineering, AI/ML, research and product development.
+*Curiosity is where every meaningful build begins.*
 
-I believe the best way to understand technology is to build with it — experiment, make mistakes, improve and keep going.
+</div>
 
-**A few things that define my journey:**
+Hey, I'm **Samrudhi** — a Computer Engineering student at VIT Pune.
 
-- Building full-stack applications with real-world use cases.
-- Exploring AI/ML and data-driven problem solving.
-- Working on database systems and software engineering projects.
-- Participating in hackathons and collaborative technical initiatives.
-- Exploring academic research and innovation.
-- Taking on technical coordination and team responsibilities.
+I enjoy exploring how technology can move beyond code and become something useful. From designing full-stack applications and experimenting with machine learning to exploring research and product ideas, I like understanding the problem before building the solution.
 
----
+My approach is simple:
 
-## 02 — WHAT I'VE BEEN BUILDING
-
-I prefer projects that involve more than just writing code — projects where there's a problem to understand, a system to design and something meaningful to deliver.
-
-### 01. NutriTrack
-
-**Smart Nutrition & Grocery Planning Platform**
-
-<p>
-  <img src="https://img.shields.io/badge/Full--Stack-174D3A?style=flat-square" />
-  <img src="https://img.shields.io/badge/Web%20%2B%20Mobile-C5A46D?style=flat-square&labelColor=252525" />
-</p>
-
-NutriTrack is a nutrition and grocery companion designed to connect personalized nutrition goals with food discovery and grocery planning.
-
-**What I've worked on:**
-- User registration, authentication and profile management.
-- Personalized nutrition goal estimation.
-- Food discovery, search and filtering.
-- Meal planning and grocery basket management.
-- Quantity-aware basket calculations.
-- Basket health scores and nutrition insights.
-- Responsive web experience and Android application.
-
-**Technology**
-
-`React` `TypeScript` `Vite` `Node.js` `Express` `PostgreSQL` `React Native` `Expo`
-
-**Deployment & Infrastructure**
-
-`Vercel` · `Render` · `Neon`
-
-**Repository:** [Explore NutriTrack](https://github.com/samrudhichattar-blip/NutriTrack)
+- Build things that solve actual problems.
+- Experiment with technologies beyond the classroom.
+- Learn by designing, breaking and improving systems.
+- Combine engineering with creativity and an entrepreneurial mindset.
 
 ---
 
-### 02. AutoNormalizer
+<div align="center">
 
-**Automated Database Normalization & Analysis**
+<img src="https://capsule-render.vercel.app/api?type=rect&color=183C32&height=3" width="100%"/>
 
-<p>
-  <img src="https://img.shields.io/badge/DBMS-174D3A?style=flat-square" />
-  <img src="https://img.shields.io/badge/Data%20Engineering-C5A46D?style=flat-square&labelColor=252525" />
-</p>
+### 02 / SELECTED WORK
 
-AutoNormalizer explores how unorganized CSV data can be transformed into structured relational database designs.
+*Ideas, experiments and systems in progress.*
 
-**What I've worked on:**
-- CSV upload and data profiling.
-- Functional dependency analysis.
-- Candidate key identification.
-- Normalization from 1NF, 2NF and 3NF to BCNF and 4NF.
-- Dataset-aware assistant and analysis support.
-- Relational database design and optimization.
+</div>
 
-**Technology**
+<table>
+<tr>
+<td width="50%" valign="top">
 
-`Python` · `DBMS` · `Database Design` · `Data Analysis`
+<h3>01 · NutriTrack</h3>
 
-**Repository:** [Explore AutoNormalizer](https://github.com/samrudhichattar-blip/AutoNormalizer)
+**Nutrition meets intelligent grocery planning.**
 
----
+A full-stack platform connecting personalized nutrition goals with food discovery, meal planning and grocery management.
 
-### 03. RingWatch
+- Personalized nutrition targets
+- Food discovery and filtering
+- Quantity-aware grocery basket
+- Nutrition insights and health scoring
+- Web and Android experience
 
-**Exploring Fraud Ring Detection with Machine Learning**
+**Stack**
 
-<p>
-  <img src="https://img.shields.io/badge/AI%20%2F%20ML-174D3A?style=flat-square" />
-  <img src="https://img.shields.io/badge/Exploration-C5A46D?style=flat-square&labelColor=252525" />
-</p>
+`React` `TypeScript` `Node.js` `Express` `PostgreSQL` `Expo`
 
-An ongoing project exploring how transaction relationships and network patterns can help identify coordinated fraudulent activity.
+[↗ Explore Repository](https://github.com/samrudhichattar-blip/NutriTrack)
 
-**Areas of exploration:**
-- Transaction data analysis.
-- Suspicious pattern identification.
-- Relationship and network analysis.
-- Machine learning approaches to fraud detection.
+</td>
+<td width="50%" valign="top">
 
-**Technology**
+<h3>02 · AutoNormalizer</h3>
 
-`Python` · `Machine Learning` · `Graph Analytics` · `Data Analysis`
+**Making messy data relationally structured.**
 
----
+A DBMS project that transforms unorganized CSV datasets into structured relational database designs.
 
-### 04. PayPlan
+- CSV profiling and analysis
+- Functional dependency detection
+- Candidate key identification
+- 1NF, 2NF, 3NF, BCNF and 4NF
+- Dataset-aware offline assistant
 
-**Mathematics Behind Financial Planning**
+**Stack**
 
-A Discrete Mathematics project exploring the application of mathematical concepts to practical financial planning.
+`Python` `DBMS` `Data Analysis` `Database Design`
 
-**Areas of focus:**
-- Loan and EMI planning.
-- Savings projections.
-- Recurrence relations.
-- Generating functions.
-- Mathematical modelling of financial scenarios.
+[↗ Explore Repository](https://github.com/samrudhichattar-blip/AutoNormalizer)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<h3>03 · RingWatch</h3>
+
+**Finding patterns behind coordinated fraud.**
+
+An ongoing ML exploration into suspicious transaction relationships and coordinated fraudulent activity.
+
+- Transaction analysis
+- Suspicious pattern detection
+- Network and relationship analysis
+- Machine learning approaches
+
+**Stack**
+
+`Python` `Machine Learning` `Graph Analytics`
+
+</td>
+<td width="50%" valign="top">
+
+<h3>04 · PayPlan</h3>
+
+**The mathematics behind financial planning.**
+
+A Discrete Mathematics project exploring mathematical models for financial planning.
+
+- Loan and EMI modelling
+- Savings projections
+- Recurrence relations
+- Generating functions
 
 **Concepts**
 
-`Discrete Mathematics` · `Recurrence Relations` · `Generating Functions`
+`Discrete Mathematics` `Mathematical Modelling`
+
+</td>
+</tr>
+</table>
 
 ---
 
-## 03 — RESEARCH & INNOVATION
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=183C32&height=3" width="100%"/>
+
+### 03 / RESEARCH & INNOVATION
+
+</div>
 
 ### SafeCross — Research Paper
 
-<kbd>ACCEPTED · ICSCDS</kbd>
+<img src="https://img.shields.io/badge/STATUS-ACCEPTED-183C32?style=flat-square&labelColor=DCCBA8" />
 
-An academic research project focused on developing and presenting a technology-driven solution.
+Research work accepted at **ICSCDS**.
 
-The work involved exploring the problem, developing the proposed approach, preparing technical documentation and communicating the research through an academic conference.
+The experience involved problem analysis, literature exploration, methodology development, technical documentation and academic paper preparation.
 
-**Research experience includes:**
-- Problem identification and analysis.
-- Literature exploration.
-- Research methodology.
-- Technical documentation.
-- Academic paper preparation and presentation.
-
-*Research paper accepted at ICSCDS.*
+*Interested in the space where engineering, research and practical innovation meet.*
 
 ---
 
-## 04 — LEADERSHIP & COLLABORATION
+<div align="center">
 
-I enjoy being involved in technical communities, collaborating with people and contributing beyond individual project work.
+<img src="https://capsule-render.vercel.app/api?type=rect&color=183C32&height=3" width="100%"/>
 
-<table>
-  <tr>
-    <td width="50%">
-      <h3>Technical Coordinator</h3>
-      <b>Abhivriddhi · VIT Pune</b>
-      <p>Contributing to technical coordination, team collaboration and technology-related initiatives.</p>
-    </td>
-    <td width="50%">
-      <h3>Technical Coordinator</h3>
-      <b>CSA · VIT Pune</b>
-      <p>Working with the technical team and contributing to coordination and technical activities.</p>
-    </td>
-  </tr>
-</table>
+### 04 / BEYOND INDIVIDUAL BUILDS
 
-### Hackathon Participation
+*Technology is also about people, collaboration and initiative.*
 
-I have participated in hackathons, exploring problem statements, collaborating with teams and working on solution development under time constraints.
+</div>
 
-For me, hackathons are a great opportunity to learn quickly, exchange ideas and experience practical problem-solving.
-
----
-
-## 05 — THE TECHNOLOGY TOOLKIT
-
-Technologies and tools I've worked with or explored across my projects.
-
-### Programming Languages
-
-<p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
-</p>
-
-### Frontend Development
-
-<p>
-  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
-  <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" />
-</p>
-
-### Backend & Databases
-
-<p>
-  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/Express-404D59?style=flat-square&logo=express&logoColor=white" />
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/Neon-00E599?style=flat-square&logo=neon&logoColor=black" />
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" />
-</p>
-
-### Cloud & Deployment
-
-<p>
-  <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white" />
-  <img src="https://img.shields.io/badge/Render-46E3B7?style=flat-square&logo=render&logoColor=black" />
-  <img src="https://img.shields.io/badge/Neon-00E599?style=flat-square&logo=neon&logoColor=black" />
-</p>
-
-### Mobile Development
-
-<p>
-  <img src="https://img.shields.io/badge/React_Native-20232A?style=flat-square&logo=react&logoColor=61DAFB" />
-  <img src="https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white" />
-</p>
-
-### Development Tools
-
-<p>
-  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub_Desktop-8034A9?style=flat-square&logo=github&logoColor=white" />
-  <img src="https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white" />
-</p>
-
----
-
-## 06 — CURRENTLY EXPLORING
-
-| Area | What interests me |
+| Role | Community |
 |:---|:---|
-| AI & Machine Learning | Practical intelligent systems and ML applications |
-| Full-Stack Engineering | Building reliable, scalable applications |
-| Data & Databases | Data modelling, normalization and optimization |
-| Research | Technical innovation and experimentation |
-| Product Development | Understanding users and building useful products |
-| Entrepreneurship | Turning ideas into sustainable products |
+| Technical Coordinator | Abhivriddhi · VIT Pune |
+| Technical Coordinator | CSA · VIT Pune |
+| Participant | Hackathons & collaborative builds |
+
+I enjoy contributing to technical communities, working with teams and taking ideas from discussion to execution.
 
 ---
 
-## 07 — BEYOND THE CODE
+<div align="center">
 
-Technology is one part of what interests me. I also enjoy bringing people, ideas and different perspectives together.
+<img src="https://capsule-render.vercel.app/api?type=rect&color=183C32&height=3" width="100%"/>
 
-I'm curious about how products are built, how teams work, how research becomes innovation and how an idea can eventually become a business.
+### 05 / THE TOOLKIT
 
-My long-term ambition is to build technology-driven products of my own — combining engineering, creativity and an entrepreneurial mindset.
+*Technologies I've worked with and continue to explore.*
+
+</div>
+
+**LANGUAGES**
+
+![Python](https://img.shields.io/badge/Python-183C32?style=flat-square&logo=python&logoColor=F5EBDD)
+![C++](https://img.shields.io/badge/C++-183C32?style=flat-square&logo=cplusplus&logoColor=F5EBDD)
+![JavaScript](https://img.shields.io/badge/JavaScript-183C32?style=flat-square&logo=javascript&logoColor=F5EBDD)
+![TypeScript](https://img.shields.io/badge/TypeScript-183C32?style=flat-square&logo=typescript&logoColor=F5EBDD)
+
+**FRONTEND & MOBILE**
+
+![React](https://img.shields.io/badge/React-183C32?style=flat-square&logo=react&logoColor=F5EBDD)
+![Vite](https://img.shields.io/badge/Vite-183C32?style=flat-square&logo=vite&logoColor=F5EBDD)
+![HTML5](https://img.shields.io/badge/HTML5-183C32?style=flat-square&logo=html5&logoColor=F5EBDD)
+![CSS3](https://img.shields.io/badge/CSS3-183C32?style=flat-square&logo=css3&logoColor=F5EBDD)
+![React Native](https://img.shields.io/badge/React_Native-183C32?style=flat-square&logo=react&logoColor=F5EBDD)
+![Expo](https://img.shields.io/badge/Expo-183C32?style=flat-square&logo=expo&logoColor=F5EBDD)
+
+**BACKEND & DATABASES**
+
+![Node.js](https://img.shields.io/badge/Node.js-183C32?style=flat-square&logo=nodedotjs&logoColor=F5EBDD)
+![Express](https://img.shields.io/badge/Express-183C32?style=flat-square&logo=express&logoColor=F5EBDD)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-183C32?style=flat-square&logo=postgresql&logoColor=F5EBDD)
+![MongoDB](https://img.shields.io/badge/MongoDB-183C32?style=flat-square&logo=mongodb&logoColor=F5EBDD)
+
+**TOOLS & DEPLOYMENT**
+
+![Git](https://img.shields.io/badge/Git-183C32?style=flat-square&logo=git&logoColor=F5EBDD)
+![GitHub](https://img.shields.io/badge/GitHub-183C32?style=flat-square&logo=github&logoColor=F5EBDD)
+![Postman](https://img.shields.io/badge/Postman-183C32?style=flat-square&logo=postman&logoColor=F5EBDD)
+![Vercel](https://img.shields.io/badge/Vercel-183C32?style=flat-square&logo=vercel&logoColor=F5EBDD)
+![Render](https://img.shields.io/badge/Render-183C32?style=flat-square&logo=render&logoColor=F5EBDD)
 
 ---
 
-## 08 — LET'S CONNECT
+<div align="center">
 
-I'm always open to connecting with developers, researchers, students, builders and people who enjoy exploring new ideas.
+<img src="https://capsule-render.vercel.app/api?type=rect&color=183C32&height=3" width="100%"/>
 
-<p align="center">
-  <a href="https://github.com/samrudhichattar-blip">
-    <img src="https://img.shields.io/badge/GitHub-Explore%20my%20work-18181B?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-</p>
+### 06 / WHAT'S NEXT?
 
-<p align="center">
-  <i>Curious by nature. Building with purpose. Growing through every experiment.</i>
-</p>
+</div>
 
-<p align="center">
-  <sub>Designed with intention · Built through curiosity</sub>
-</p>
+| Exploring | Direction |
+|:---|:---|
+| AI & Machine Learning | Practical intelligent systems |
+| Full-Stack Engineering | Reliable, scalable applications |
+| Data & Databases | Modelling and optimization |
+| Research | Experimentation and innovation |
+| Entrepreneurship | Turning ideas into products |
+
+---
+
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=183C32&height=3" width="100%"/>
+
+### 07 / THE BIGGER PICTURE
+
+*Code is a medium. Creating something meaningful is the goal.*
+
+I want to build technology-driven products of my own — combining engineering, creativity, research and an entrepreneurial mindset.
+
+I'm always curious about what can be improved, what can be built differently and what hasn't been explored yet.
+
+<br/>
+
+### LET'S CONNECT
+
+**Curious by nature. Building with purpose.**
+
+[GitHub](https://github.com/samrudhichattar-blip) · [LinkedIn](https://www.linkedin.com/in/samrudhi-chattar-071341383?utm_source=share_via&utm_content=profile&utm_medium=member_android)
+
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=183C32&height=120&section=footer" width="100%"/>
+
+<sub>DESIGNED WITH INTENTION · BUILT THROUGH CURIOSITY</sub>
+
+</div>
