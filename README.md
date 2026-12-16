@@ -1,15 +1,13 @@
 
 <div align="center">
 
-<img src="./profile-banner.gif" width="100%" alt="Samrudhi Chattar"/>
+<img src="./profile-banner.gif" width="100%" />
 
 <br/>
 
 **FULL-STACK · AI / ML · RESEARCH · ENTREPRENEURSHIP**
 
-*Building ideas into reality. Always learning. Always building.*
-
-[GitHub](https://github.com/samrudhichattar-blip) · [LinkedIn](https://www.linkedin.com/in/samrudhi-chattar-071341383/) · [Email](mailto:samrudhichattar@gmail.com)
+*Logical architecture. Creative execution.*
 
 </div>
 
@@ -21,11 +19,7 @@ Hey, I'm **Samrudhi** — a Computer Engineering student at VIT Pune.
 
 I enjoy exploring how technology can move beyond code and become something useful. From designing full-stack applications and experimenting with machine learning to exploring research and product ideas, I like understanding the problem before building the solution.
 
-<div align="center">
-
 `BUILD WITH INTENTION` ✦ `THINK IN SYSTEMS` ✦ `LEARN BY EXPERIMENTING`
-
-</div>
 
 ---
 
@@ -33,12 +27,11 @@ I enjoy exploring how technology can move beyond code and become something usefu
 
 *Ideas, experiments and systems in progress.*
 
-<table>
-<tr>
-<td width="50%" valign="top">
+<div align="center">
+<img src="./assets/nutritrack.svg" width="100%" alt="NutriTrack"/>
+</div>
 
 ### NutriTrack
-
 **Smart Nutrition & Grocery Planning Platform**
 
 A full-stack platform connecting personalized nutrition goals with food discovery, meal planning and grocery management.
@@ -53,11 +46,11 @@ A full-stack platform connecting personalized nutrition goals with food discover
 
 [↗ Explore NutriTrack](https://github.com/samrudhichattar-blip/NutriTrack)
 
-</td>
-<td width="50%" valign="top">
+<div align="center">
+<img src="./assets/autonormalizer.svg" width="100%" alt="AutoNormalizer"/>
+</div>
 
 ### AutoNormalizer
-
 **Automated Database Normalization & Analysis**
 
 A DBMS project that transforms unorganized CSV datasets into structured relational database designs.
@@ -68,33 +61,31 @@ A DBMS project that transforms unorganized CSV datasets into structured relation
 - 1NF, 2NF, 3NF, BCNF and 4NF
 - Dataset-aware offline assistant
 
-`Python` `DBMS` `Data Analysis` `Database Design`
+`Python` `DBMS` `Data Analysis`
 
 [↗ Explore AutoNormalizer](https://github.com/samrudhichattar-blip/AutoNormalizer)
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+<div align="center">
+<img src="./assets/ringwatch.svg" width="100%" alt="RingWatch"/>
+</div>
 
 ### RingWatch
-
 **Exploring Fraud Ring Detection with ML**
 
 An ongoing exploration into suspicious transaction relationships and coordinated fraudulent activity.
 
 - Transaction analysis
 - Suspicious pattern detection
-- Network and relationship analysis
+- Network relationship analysis
 - Machine learning approaches
 
 `Python` `Machine Learning` `Graph Analytics`
 
-</td>
-<td width="50%" valign="top">
+<div align="center">
+<img src="./assets/payplan.svg" width="100%" alt="PayPlan"/>
+</div>
 
 ### PayPlan
-
 **The Mathematics Behind Financial Planning**
 
 A Discrete Mathematics project exploring mathematical models for financial planning.
@@ -106,19 +97,15 @@ A Discrete Mathematics project exploring mathematical models for financial plann
 
 `Discrete Mathematics` `Mathematical Modelling`
 
-</td>
-</tr>
-</table>
-
 ---
 
 ## 03 / RESEARCH & INNOVATION
 
 ### SafeCross — Research Paper
 
-`ACCEPTED · ICSCDS`
+<kbd>ACCEPTED · ICSCDS</kbd>
 
-Research work accepted at **ICSCDS**. The work involved problem analysis, literature exploration, methodology development, technical documentation and academic paper preparation.
+Research work accepted at ICSCDS, involving problem analysis, literature exploration, methodology development and academic paper preparation.
 
 ---
 
@@ -129,8 +116,6 @@ Research work accepted at **ICSCDS**. The work involved problem analysis, litera
 | Technical Coordinator | Abhivriddhi · VIT Pune |
 | Technical Coordinator | CSA · VIT Pune |
 | Participant | Hackathons and collaborative builds |
-
-I enjoy contributing to technical communities, working with teams and taking ideas from discussion to execution.
 
 ---
 
@@ -174,7 +159,7 @@ I enjoy contributing to technical communities, working with teams and taking ide
 | Focus | Direction |
 |:--|:--|
 | AI & Machine Learning | Practical intelligent systems |
-| Full-Stack Engineering | Reliable, scalable applications |
+| Full-Stack Engineering | Reliable applications |
 | Data & Databases | Modelling and optimization |
 | Research | Experimentation and innovation |
 | Entrepreneurship | Turning ideas into products |
@@ -189,14 +174,12 @@ I want to build technology-driven products of my own — combining engineering, 
 
 <div align="center">
 
+<img src="./assets/divider.svg" width="100%" alt="Gold infinity wave"/>
+
 ### LET'S CONNECT
 
-*Building ideas into reality. Always learning. Always building.*
+[GitHub](https://github.com/samrudhichattar-blip) · [LinkedIn](https://www.linkedin.com/) · [Email](mailto:samrudhichattar@gmail.com)
 
-[GitHub](https://github.com/samrudhichattar-blip) · [LinkedIn](https://www.linkedin.com/in/samrudhi-chattar-071341383/) · [Email](mailto:samrudhichattar@gmail.com)
-
-<br/>
-
-`DESIGNED WITH INTENTION` ✦ `BUILT THROUGH CURIOSITY`
+*Always learning. Always building.*
 
 </div>
