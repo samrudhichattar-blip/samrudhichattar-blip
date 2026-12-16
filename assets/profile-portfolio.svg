@@ -1,1 +1,115 @@
 
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="2860" viewBox="0 0 1200 2860">
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#080909"/><stop offset=".52" stop-color="#11110f"/><stop offset="1" stop-color="#17130d"/></linearGradient>
+ <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#80643b"/><stop offset=".48" stop-color="#e5cd98"/><stop offset="1" stop-color="#987548"/></linearGradient>
+ <linearGradient id="panel" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#191916"/><stop offset="1" stop-color="#101110"/></linearGradient>
+ <style>
+ .serif{font-family:Georgia,'Times New Roman',serif;fill:#eee5d5}
+ .sans{font-family:Arial,Helvetica,sans-serif;fill:#ddd4c5}
+ .muted{font-family:Arial,Helvetica,sans-serif;fill:#a99e8b}
+ .gold{font-family:Arial,Helvetica,sans-serif;fill:#d7b979}
+ .mono{font-family:'Courier New',monospace;fill:#cbbda4}
+ .rule{stroke:url(#gold);fill:none;opacity:.75}
+ .card{fill:url(#panel);stroke="#715b3c";stroke-width:1.2}
+ </style>
+</defs>
+<rect width="1200" height="2860" fill="url(#bg)"/>
+<!-- quiet orbital linework -->
+<g class="rule" stroke-width="1.4" opacity=".55">
+ <path d="M28 28h58M28 28v58M1172 28h-58M1172 28v58M28 2832h58M28 2832v-58M1172 2832h-58M1172 2832v-58"/>
+ <path d="M820 70 C920 5 1080 25 1125 120 C1165 205 1060 250 970 190 C880 130 820 55 735 125 C650 195 560 185 575 110 C590 35 720 20 820 70Z"/>
+ <path d="M760 30v235M650 145h420M890 35l-145 210M1010 45l-205 190"/>
+ <circle cx="820" cy="70" r="4" fill="#d7b979"/><circle cx="970" cy="190" r="3" fill="#d7b979"/>
+</g>
+<!-- hero -->
+<text x="72" y="82" class="gold" font-size="15" letter-spacing="4">COMPUTER ENGINEERING · VIT PUNE · INDIA</text>
+<text x="72" y="190" class="serif" font-size="91" letter-spacing="1">SAMRUDHI</text>
+<text x="72" y="286" class="serif" font-size="91" letter-spacing="1">CHATTAR</text>
+<text x="76" y="344" class="serif" font-size="28" font-style="italic" fill="#d7b979">Logical architecture. Creative execution.</text>
+<text x="76" y="410" class="sans" font-size="17" letter-spacing="3">FULL-STACK  ·  AI / ML  ·  RESEARCH  ·  ENTREPRENEURSHIP</text>
+<text x="76" y="450" class="muted" font-size="18" font-style="italic">Building ideas into reality. Always learning. Always building.</text>
+<path d="M60 500H1140" class="rule"/>
+<!-- story -->
+<text x="70" y="565" class="gold" font-size="15" letter-spacing="3">01 / THE STORY</text>
+<text x="70" y="620" class="serif" font-size="42">Curiosity becomes creation.</text>
+<rect x="60" y="650" width="1080" height="205" rx="12" fill="url(#panel)" stroke="#715b3c"/>
+<text x="95" y="710" class="sans" font-size="22">Hey, I'm Samrudhi — a Computer Engineering student at VIT Pune.</text>
+<text x="95" y="758" class="muted" font-size="19">I enjoy exploring how technology can move beyond code and become useful.</text>
+<text x="95" y="792" class="muted" font-size="19">My work spans full-stack engineering, machine learning, research and product ideas.</text>
+<text x="95" y="826" class="gold" font-size="15" letter-spacing="2">BUILD WITH INTENTION   ✦   THINK IN SYSTEMS   ✦   LEARN BY EXPERIMENTING</text>
+<path d="M60 900H1140" class="rule"/>
+<!-- projects -->
+<text x="70" y="965" class="gold" font-size="15" letter-spacing="3">02 / SELECTED WORK</text>
+<text x="70" y="1018" class="serif" font-size="42">A few things taking shape.</text>
+<text x="70" y="1050" class="muted" font-size="17" font-style="italic">Ideas, experiments and systems in progress.</text>
+<!-- project cards -->
+<rect x="60" y="1085" width="520" height="335" rx="12" fill="url(#panel)" stroke="#80643b"/>
+<rect x="620" y="1085" width="520" height="335" rx="12" fill="url(#panel)" stroke="#80643b"/>
+<rect x="60" y="1445" width="520" height="335" rx="12" fill="url(#panel)" stroke="#80643b"/>
+<rect x="620" y="1445" width="520" height="335" rx="12" fill="url(#panel)" stroke="#80643b"/>
+<!-- card ornaments -->
+<g class="rule" stroke-width="2">
+ <path d="M455 1120h75M492 1100v70M465 1150c40-45 70-45 95 0"/>
+ <ellipse cx="1040" cy="1150" rx="45" ry="18"/><path d="M995 1150v48c0 25 90 25 90 0v-48M995 1174c0 25 90 25 90 0"/>
+ <path d="M430 1510l60 35 40-60 30 70-55 55-80-25z"/><circle cx="430" cy="1510" r="7"/><circle cx="490" cy="1545" r="7"/><circle cx="530" cy="1485" r="7"/><circle cx="560" cy="1555" r="7"/>
+ <path d="M1000 1520h100M1000 1550h70M1000 1580h120M1000 1610h80"/>
+</g>
+<text x="92" y="1155" class="serif" font-size="37">NutriTrack</text>
+<text x="92" y="1190" class="gold" font-size="13" letter-spacing="2">NUTRITION &amp; GROCERY PLANNING</text>
+<text x="92" y="1250" class="sans" font-size="18">A full-stack platform connecting personalized</text>
+<text x="92" y="1278" class="sans" font-size="18">nutrition goals with food discovery, meal planning</text>
+<text x="92" y="1306" class="sans" font-size="18">and quantity-aware grocery management.</text>
+<text x="92" y="1360" class="muted" font-size="15">React · TypeScript · Node.js · PostgreSQL · Expo</text>
+<text x="92" y="1390" class="gold" font-size="14">01  /  FULL-STACK PRODUCT</text>
+<text x="652" y="1155" class="serif" font-size="37">AutoNormalizer</text>
+<text x="652" y="1190" class="gold" font-size="13" letter-spacing="2">DATABASE NORMALIZATION &amp; ANALYSIS</text>
+<text x="652" y="1250" class="sans" font-size="18">Transforms unorganized CSV datasets into</text>
+<text x="652" y="1278" class="sans" font-size="18">structured relational designs using dependency</text>
+<text x="652" y="1306" class="sans" font-size="18">analysis, keys and normalization techniques.</text>
+<text x="652" y="1360" class="muted" font-size="15">Python · DBMS · Data Analysis · Offline assistant</text>
+<text x="652" y="1390" class="gold" font-size="14">02  /  DATABASE SYSTEMS</text>
+<text x="92" y="1515" class="serif" font-size="37">RingWatch</text>
+<text x="92" y="1550" class="gold" font-size="13" letter-spacing="2">FRAUD RING DETECTION WITH ML</text>
+<text x="92" y="1610" class="sans" font-size="18">An ongoing exploration into suspicious</text>
+<text x="92" y="1638" class="sans" font-size="18">transaction relationships and coordinated</text>
+<text x="92" y="1666" class="sans" font-size="18">fraudulent activity through network analysis.</text>
+<text x="92" y="1720" class="muted" font-size="15">Python · Machine Learning · Graph Analytics</text>
+<text x="92" y="1750" class="gold" font-size="14">03  /  APPLIED ML</text>
+<text x="652" y="1515" class="serif" font-size="37">PayPlan</text>
+<text x="652" y="1550" class="gold" font-size="13" letter-spacing="2">MATHEMATICS FOR FINANCIAL PLANNING</text>
+<text x="652" y="1610" class="sans" font-size="18">A Discrete Mathematics project exploring</text>
+<text x="652" y="1638" class="sans" font-size="18">mathematical models for loans, EMIs and</text>
+<text x="652" y="1666" class="sans" font-size="18">savings projections.</text>
+<text x="652" y="1720" class="muted" font-size="15">Recurrence relations · Generating functions</text>
+<text x="652" y="1750" class="gold" font-size="14">04  /  MATHEMATICAL MODELLING</text>
+<path d="M60 1830H1140" class="rule"/>
+<!-- research + leadership -->
+<text x="70" y="1895" class="gold" font-size="15" letter-spacing="3">03 / RESEARCH &amp; LEADERSHIP</text>
+<rect x="60" y="1930" width="520" height="250" rx="12" fill="url(#panel)" stroke="#80643b"/>
+<rect x="620" y="1930" width="520" height="250" rx="12" fill="url(#panel)" stroke="#80643b"/>
+<text x="92" y="1995" class="serif" font-size="34">SafeCross</text>
+<text x="92" y="2035" class="gold" font-size="14" letter-spacing="2">RESEARCH PAPER · ACCEPTED AT ICSCDS</text>
+<text x="92" y="2090" class="sans" font-size="18">Research involving problem analysis, literature</text>
+<text x="92" y="2118" class="sans" font-size="18">exploration, methodology and paper preparation.</text>
+<text x="652" y="1995" class="serif" font-size="32">Leadership &amp; Community</text>
+<text x="652" y="2045" class="gold" font-size="14" letter-spacing="2">TECHNICAL COORDINATOR</text>
+<text x="652" y="2090" class="sans" font-size="19">Abhivriddhi · VIT Pune</text>
+<text x="652" y="2125" class="sans" font-size="19">CSA · VIT Pune</text>
+<path d="M60 2225H1140" class="rule"/>
+<!-- stack -->
+<text x="70" y="2290" class="gold" font-size="15" letter-spacing="3">04 / THE TOOLKIT</text>
+<rect x="60" y="2325" width="1080" height="245" rx="12" fill="url(#panel)" stroke="#80643b"/>
+<text x="95" y="2385" class="gold" font-size="14" letter-spacing="2">LANGUAGES</text>
+<text x="95" y="2425" class="sans" font-size="21">Python   ·   C++   ·   JavaScript   ·   TypeScript</text>
+<path d="M95 2450H1105" stroke="#6b593c" opacity=".7"/>
+<text x="95" y="2500" class="gold" font-size="14" letter-spacing="2">FRONTEND &amp; MOBILE</text>
+<text x="95" y="2540" class="sans" font-size="20">React   ·   Vite   ·   HTML   ·   CSS   ·   React Native   ·   Expo</text>
+<path d="M95 2565H1105" stroke="#6b593c" opacity=".7"/>
+<text x="95" y="2615" class="gold" font-size="14" letter-spacing="2">BACKEND, DATA &amp; TOOLS</text>
+<text x="95" y="2655" class="sans" font-size="20">Node.js   ·   Express   ·   PostgreSQL   ·   MongoDB   ·   Git   ·   Postman</text>
+<path d="M60 2705H1140" class="rule"/>
+<!-- footer -->
+<text x="600" y="2770" text-anchor="middle" class="serif" font-size="30">Logical architecture. Creative execution.</text>
+<text x="600" y="2815" text-anchor="middle" class="gold" font-size="14" letter-spacing="3">ALWAYS LEARNING  ·  ALWAYS BUILDING</text>
+</svg>
