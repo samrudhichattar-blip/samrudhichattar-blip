@@ -1,0 +1,98 @@
+<svg fill="none" viewBox="0 0 900 220" width="900" height="220" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    .bg { fill: #0A0B0E; }
+    .border { stroke: #23252E; stroke-width: 1.2; }
+    .header { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 11px; fill: #C69A73; letter-spacing: 1.8px; }
+    .tile { fill: #0F1117; stroke: #23252E; stroke-width: 1; }
+    .code { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 14px; font-weight: 700; fill: #C69A73; }
+    .label { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 10.5px; fill: #D4D6DF; }
+  </style>
+
+  <rect x="1" y="1" width="898" height="218" rx="12" class="bg border" />
+
+  
+  <rect x="28" y="22" width="8" height="8" rx="2" fill="#C69A73" />
+  <text x="46" y="30" class="header">THE TOOLKIT</text>
+
+  
+  
+  <rect x="28" y="48" width="98" height="68" rx="8" class="tile" />
+  <text x="77" y="77" text-anchor="middle" class="code">PY</text>
+  <text x="77" y="100" text-anchor="middle" class="label">Python</text>
+
+  
+  <rect x="135" y="48" width="98" height="68" rx="8" class="tile" />
+  <text x="184" y="77" text-anchor="middle" class="code">TS</text>
+  <text x="184" y="100" text-anchor="middle" class="label">TypeScript</text>
+
+  
+  <rect x="242" y="48" width="98" height="68" rx="8" class="tile" />
+  <text x="291" y="77" text-anchor="middle" class="code">JS</text>
+  <text x="291" y="100" text-anchor="middle" class="label">JavaScript</text>
+
+  
+  <rect x="349" y="48" width="98" height="68" rx="8" class="tile" />
+  <text x="398" y="77" text-anchor="middle" class="code">C++</text>
+  <text x="398" y="100" text-anchor="middle" class="label">C++</text>
+
+  
+  <rect x="456" y="48" width="98" height="68" rx="8" class="tile" />
+  <text x="505" y="77" text-anchor="middle" class="code">JV</text>
+  <text x="505" y="100" text-anchor="middle" class="label">Java</text>
+
+  
+  <rect x="563" y="48" width="98" height="68" rx="8" class="tile" />
+  <text x="612" y="77" text-anchor="middle" class="code">⚛</text>
+  <text x="612" y="100" text-anchor="middle" class="label">React</text>
+
+  
+  <rect x="670" y="48" width="98" height="68" rx="8" class="tile" />
+  <text x="719" y="77" text-anchor="middle" class="code">⚡</text>
+  <text x="719" y="100" text-anchor="middle" class="label">Vite</text>
+
+  
+  <rect x="777" y="48" width="98" height="68" rx="8" class="tile" />
+  <text x="826" y="77" text-anchor="middle" class="code">ND</text>
+  <text x="826" y="100" text-anchor="middle" class="label">Node.js</text>
+
+  
+  
+  <rect x="28" y="128" width="98" height="68" rx="8" class="tile" />
+  <text x="77" y="157" text-anchor="middle" class="code">EX</text>
+  <text x="77" y="180" text-anchor="middle" class="label">Express</text>
+
+  
+  <rect x="135" y="128" width="98" height="68" rx="8" class="tile" />
+  <text x="184" y="157" text-anchor="middle" class="code">PG</text>
+  <text x="184" y="180" text-anchor="middle" class="label">PostgreSQL</text>
+
+  
+  <rect x="242" y="128" width="98" height="68" rx="8" class="tile" />
+  <text x="291" y="157" text-anchor="middle" class="code">DB</text>
+  <text x="291" y="180" text-anchor="middle" class="label">MongoDB</text>
+
+  
+  <rect x="349" y="128" width="98" height="68" rx="8" class="tile" />
+  <text x="398" y="157" text-anchor="middle" class="code">&lt;/&gt;</text>
+  <text x="398" y="180" text-anchor="middle" class="label">HTML5</text>
+
+  
+  <rect x="456" y="128" width="98" height="68" rx="8" class="tile" />
+  <text x="505" y="157" text-anchor="middle" class="code">#</text>
+  <text x="505" y="180" text-anchor="middle" class="label">CSS3</text>
+
+  
+  <rect x="563" y="128" width="98" height="68" rx="8" class="tile" />
+  <text x="612" y="157" text-anchor="middle" class="code">GIT</text>
+  <text x="612" y="180" text-anchor="middle" class="label">Git</text>
+
+  
+  <rect x="670" y="128" width="98" height="68" rx="8" class="tile" />
+  <text x="719" y="157" text-anchor="middle" class="code">VS</text>
+  <text x="719" y="180" text-anchor="middle" class="label">VS Code</text>
+
+  
+  <rect x="777" y="128" width="98" height="68" rx="8" class="tile" />
+  <text x="826" y="157" text-anchor="middle" class="code">▲</text>
+  <text x="826" y="180" text-anchor="middle" class="label">Vercel</text>
+</svg>
